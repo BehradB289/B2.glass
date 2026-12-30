@@ -27,7 +27,7 @@
   <img src="https://img.shields.io/badge/Version-2.0.0-7CE8FF?style=for-the-badge&labelColor=070910" alt="Version 2.0.0" />
   <img src="https://img.shields.io/badge/License-MIT-DCE6F5?style=for-the-badge&labelColor=070910" alt="MIT License" />
   <img src="https://img.shields.io/badge/Dependencies-Zero-A88CFF?style=for-the-badge&labelColor=070910" alt="Zero Dependencies" />
-  <a href="https://behradb289.github.io/b2glass/">
+  <a href="https://behradb289.github.io/B2.glass/">
     <img src="https://img.shields.io/badge/Live_Demo-Launch_Playground-7CE8FF?style=for-the-badge&labelColor=070910" alt="Live Demo" />
   </a>
   <img src="https://img.shields.io/badge/Theme-Dark_Obsidian_Glass-111726?style=for-the-badge&labelColor=070910" alt="Dark Obsidian Liquid Glass" />
@@ -85,7 +85,7 @@ Then apply optical depth tiers and reactive physics classes to any element:
 
 ## Live Interactive Showcase & Controls
 
-> **Live Demo:** `https://behradb289.github.io/b2glass/` *(automatically deployed on every push to `main` via GitHub Actions)*
+> **Live Demo:** `https://behradb289.github.io/B2.glass/` *(automatically deployed on every push to `main` via GitHub Actions)*
 
 Inside the interactive web studio you can test:
 - **Draggable Hero Optical Lens** — Grab and move a real Circular or Pill crystal lens over typography and spectral ribbons (pointer drag + keyboard arrow keys).
@@ -195,3 +195,20 @@ To publish on GitHub Pages automatically:
 برای مطالعه مستندات کامل فارسی به صفحه **[README.fa.md](./README.fa.md)** مراجعه کنید.
 
 </div>
+
+
+---
+
+## 📜 License / Usage
+
+**You are welcome to copy B2.glass, take ideas from it, and use it in your own projects** — including with the help of AI tools — provided that **Behrad B2 (BehradB289) is credited by name in your project**.
+
+In short:
+
+- ✅ **Allowed:** use, copy, modify, and distribute B2.glass (in whole or in part), take design/code ideas from it, and use it in personal or commercial projects.
+- 🏷️ **Required:** give clear credit to **Behrad B2 (BehradB289)** by name in your project (for example in your README, credits/about section, or source comments), with a link to this repository: https://github.com/BehradB289/B2.glass
+- ⚠️ **No warranty:** B2.glass is provided "as is", without warranty of any kind. The author is not liable for any damages arising from its use.
+
+See the [LICENSE](./LICENSE) file for the full terms.
+
+> **فارسی:** استفاده، کپی‌کردن و ایده‌گرفتن از B2.glass در پروژه‌های شما (از جمله با کمک هوش مصنوعی) آزاد است؛ فقط کافی است نام **Behrad B2 (BehradB289)** به‌عنوان سازنده در پروژه‌تان ذکر شود.
