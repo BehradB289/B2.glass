@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="b2glass Obsidian Liquid Glass UI Framework">
+  <defs>
+    <linearGradient id="bg-void" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030407" />
+      <stop offset="50%" stop-color="#060911" />
+      <stop offset="100%" stop-color="#090D18" />
+    </linearGradient>
+
+    <radialGradient id="caustic-cyan" cx="28%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#7CE8FF" stop-opacity="0.34" />
+      <stop offset="50%" stop-color="#2876A8" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#030407" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="caustic-violet" cx="76%" cy="56%" r="46%">
+      <stop offset="0%" stop-color="#A88CFF" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#4A3D94" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#030407" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="prism-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72" />
+      <stop offset="35%" stop-color="#7CE8FF" stop-opacity="0.65" />
+      <stop offset="70%" stop-color="#A88CFF" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#FFC680" stop-opacity="0.42" />
+    </linearGradient>
+
+    <linearGradient id="glass-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.12" />
+      <stop offset="45%" stop-color="#0C1220" stop-opacity="0.62" />
+      <stop offset="100%" stop-color="#050810" stop-opacity="0.82" />
+    </linearGradient>
+
+    <linearGradient id="title-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#D9F4FF" />
+      <stop offset="100%" stop-color="#9BE8FF" />
+    </linearGradient>
+
+    <linearGradient id="ribbon-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7CE8FF" stop-opacity="0" />
+      <stop offset="30%" stop-color="#7CE8FF" stop-opacity="0.55" />
+      <stop offset="65%" stop-color="#A88CFF" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#FFC680" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="soft-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <pattern id="micro-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1" />
+    </pattern>
+
+    <style>
+      .orb-a { animation: floatA 11s ease-in-out infinite alternate; transform-origin: center; }
+      .orb-b { animation: floatB 13s ease-in-out infinite alternate; transform-origin: center; }
+      .ribbon { animation: drift 9s ease-in-out infinite alternate; }
+      .sheen { animation: sweep 7s ease-in-out infinite; }
+      @keyframes floatA {
+        0% { transform: translate(-18px, -10px) scale(1); }
+        100% { transform: translate(24px, 14px) scale(1.08); }
+      }
+      @keyframes floatB {
+        0% { transform: translate(20px, 12px) scale(1.04); }
+        100% { transform: translate(-22px, -14px) scale(0.96); }
+      }
+      @keyframes drift {
+        0% { transform: translateY(-6px); opacity: 0.72; }
+        100% { transform: translateY(8px); opacity: 1; }
+      }
+      @keyframes sweep {
+        0%, 100% { opacity: 0.25; }
+        50% { opacity: 0.75; }
+      }
+    </style>
+  </defs>
+
+  <!-- Void obsidian backdrop -->
+  <rect width="1200" height="380" rx="24" fill="url(#bg-void)" />
+  <rect width="1200" height="380" rx="24" fill="url(#micro-grid)" />
+
+  <!-- Animated liquid caustic pools -->
+  <g class="orb-a">
+    <ellipse cx="340" cy="150" rx="340" ry="180" fill="url(#caustic-cyan)" />
+  </g>
+  <g class="orb-b">
+    <ellipse cx="890" cy="220" rx="340" ry="180" fill="url(#caustic-violet)" />
+  </g>
+
+  <!-- Caustic light ribbons -->
+  <g class="ribbon">
+    <path d="M -40 270 C 240 120, 520 330, 820 155 C 980 65, 1110 130, 1240 95" fill="none" stroke="url(#ribbon-grad)" stroke-width="10" stroke-linecap="round" opacity="0.55" />
+    <path d="M -40 270 C 240 120, 520 330, 820 155 C 980 65, 1110 130, 1240 95" fill="none" stroke="#E9F7FF" stroke-width="1.5" opacity="0.6" />
+    <path d="M -20 125 C 290 250, 620 75, 920 245 C 1060 320, 1140 270, 1240 250" fill="none" stroke="url(#ribbon-grad)" stroke-width="5" stroke-linecap="round" opacity="0.4" />
+  </g>
+
+  <!-- Center smoked obsidian crystal monolith -->
+  <g transform="translate(150, 58)">
+    <rect x="0" y="0" width="900" height="264" rx="28" fill="url(#glass-fill)" stroke="url(#prism-stroke)" stroke-width="1.5" />
+    <line class="sheen" x1="56" y1="1.5" x2="844" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1.5" stroke-linecap="round" />
+
+    <!-- Minimal geometric prism emblem -->
+    <g transform="translate(72, 92)">
+      <rect x="0" y="0" width="80" height="80" rx="22" fill="#0B111E" fill-opacity="0.85" stroke="url(#prism-stroke)" stroke-width="1.6" />
+      <path d="M 22 52 C 28 32, 40 23, 60 23 C 54 43, 42 56, 22 52 Z" fill="url(#title-grad)" filter="url(#soft-glow)" />
+    </g>
+
+    <!-- Monumental Brand Typography -->
+    <text x="184" y="138" fill="url(#title-grad)" font-family="'Outfit', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="72" font-weight="700" letter-spacing="-2.5">
+      b2glass
+    </text>
+    <text x="186" y="182" fill="#B8C7DF" font-family="'Plus Jakarta Sans', 'Segoe UI', -apple-system, sans-serif" font-size="22" font-weight="500" letter-spacing="0.2">
+      Obsidian Liquid Glass UI Framework &amp; Optical Animation Engine
+    </text>
+    <text x="186" y="218" fill="#7CE8FF" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="14" letter-spacing="0.8" opacity="0.92">
+      ZERO DEPENDENCIES · 4 OPTICAL DEPTH TIERS · SVG REFRACTION · 60 FPS GPU
+    </text>
+  </g>
+</svg>

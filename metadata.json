@@ -1,0 +1,6 @@
+{
+  "name": "b2glass — Obsidian Liquid Glass UI Framework",
+  "description": "An ultra-premium dark obsidian Liquid Glass UI framework, optical refraction CSS library, and interactive animation engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
